@@ -114,7 +114,7 @@ curl.exe http://localhost:8080/entries
 
 # 7 docker compose rm
 
-# 8 docker compose down
+# 8 
 
 ```
 
